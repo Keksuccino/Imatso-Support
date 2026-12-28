@@ -1,4 +1,4 @@
-# Support
+# Imatso Support & Contact
 
 - **Ask a Question**: https://github.com/Keksuccino/Imatso-Support/discussions
 - **Contact the Dev**: keksuccino@gmail.com
